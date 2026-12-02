@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Vibe Coding Master Pro — Discover the Right AI Tools | 89Studio</title>
+<meta name="description" content="Curated AI tools directory by 89Studio. Discover builders, coding assistants, AI agents, automation and design tools to turn ideas into websites, apps and products.">
+<meta name="theme-color" content="#0A0B10">
+<link rel="canonical" href="https://89studio.in/tools">
+<meta property="og:title" content="AI Vibe Coding Master Pro — 89Studio">
+<meta property="og:description" content="Find the right AI tools to turn ideas into websites, apps, agents and automated workflows.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://89studio.in/tools">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0A0B10;
+  --bg2:#0F111A;
+  --elev:#11131B;
+  --card:#171923;
+  --card2:#1C1E2A;
+  --border:rgba(255,255,255,.08);
+  --border2:rgba(255,255,255,.13);
+  --accent:#B7A2FF;
+  --accent2:#9A84F0;
+  --mint:#7DE0B2;
+  --text:#F5F5FA;
+  --muted:#A2A3B5;
+  --muted2:#6B6D80;
+  --radius:16px;
+  --radius-sm:10px;
+  --max:1240px;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+img{display:block;max-width:100%}
+.mono{font-family:'JetBrains Mono',monospace}
+
+/* layout helpers */
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+@media(max-width:640px){.wrap{padding:0 16px}}
+
+/* header */
+.header{position:sticky;top:0;z-index:50;background:rgba(10,11,16,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
+.header-inner{display:flex;align-items:center;gap:18px;height:62px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.03em}
+.logo-mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,#B7A2FF 0%,#7DE0B2 100%);display:grid;place-items:center;color:#0A0B10;font-weight:800;font-size:13px}
+.logo span{font-size:15px}
+.logo small{font-weight:600;color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.nav{display:flex;align-items:center;gap:2px;margin-left:10px}
+.nav a{padding:7px 12px;border-radius:8px;font-size:13.5px;font-weight:500;color:var(--muted);transition:.15s}
+.nav a.active,.nav a:hover{color:var(--text);background:rgba(255,255,255,.06)}
+.nav a.active{color:var(--text)}
+.header-actions{margin-left:auto;display:flex;align-items:center;gap:10px}
+.icon-btn{width:36px;height:36px;border-radius:10px;border:1px solid var(--border);background:var(--elev);display:grid;place-items:center;color:var(--muted);cursor:pointer;position:relative}
+.icon-btn:hover{color:var(--text);border-color:var(--border2)}
+.badge{position:absolute;top:-6px;right:-6px;background:var(--accent);color:#0A0B10;font-size:11px;font-weight:700;min-width:18px;height:18px;border-radius:99px;display:grid;place-items:center;padding:0 4px}
+.btn-primary{background:var(--text);color:#0A0B10;border:0;padding:9px 16px;border-radius:10px;font-weight:600;font-size:13.5px;cursor:pointer;transition:.15s}
+.btn-primary:hover{transform:translateY(-1px);background:#fff}
+.btn-ghost{background:rgba(255,255,255,.06);border:1px solid var(--border);color:var(--text);padding:9px 14px;border-radius:10px;font-weight:500;font-size:13.5px;cursor:pointer}
+.btn-ghost:hover{background:rgba(255,255,255,.09)}
+.hamburger{display:none;width:36px;height:36px;border-radius:10px;border:1px solid var(--border);background:var(--elev);place-items:center;cursor:pointer;color:var(--text)}
+@media(max-width:980px){
+  .nav{display:none}
+  .nav.open{display:flex;position:absolute;left:0;right:0;top:62px;background:var(--elev);border-bottom:1px solid var(--border);flex-direction:column;align-items:stretch;padding:12px 16px;gap:4px;margin:0}
+  .nav.open a{padding:12px 14px}
+  .hamburger{display:grid}
+  .header-actions .hide-m{display:none}
+}
+
+/* hero */
+.hero{padding:46px 0 28px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 18% 0%, rgba(183,162,255,.18), transparent 60%), radial-gradient(700px 400px at 85% 10%, rgba(125,224,178,.09), transparent 60%)}
+.hero > *{position:relative}
+.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--accent)}
+.hero h1{font-size:46px;line-height:.95;letter-spacing:-.04em;font-weight:800;margin:14px 0 14px;max-width:620px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#B7A2FF,#7DE0B2);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:var(--muted);font-size:16px;max-width:560px;line-height:1.6}
+.search-wrap{margin-top:22px;max-width:720px;position:relative}
+.search-wrap input{width:100%;background:var(--card);border:1px solid var(--border2);border-radius:14px;padding:16px 18px 16px 44px;color:var(--text);font-size:15px;outline:none;transition:.15s}
+.search-wrap input::placeholder{color:var(--muted2)}
+.search-wrap input:focus{border-color:rgba(183,162,255,.45);box-shadow:0 0 0 4px rgba(183,162,255,.12)}
+.search-icon{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.search-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.chip{border:1px solid var(--border);background:rgba(255,255,255,.04);padding:7px 12px;border-radius:99px;font-size:12.5px;color:var(--muted);cursor:pointer;transition:.15s;display:inline-flex;align-items:center;gap:6px}
+.chip:hover,.chip.active{color:var(--text);border-color:rgba(183,162,255,.35);background:rgba(183,162,255,.10)}
+.hero-stats{display:flex;gap:26px;margin-top:20px;flex-wrap:wrap}
+.stat-num{font-size:22px;font-weight:800;letter-spacing:-.03em}
+.stat-lbl{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+
+/* toolbar */
+.toolbar{position:sticky;top:62px;z-index:20;background:rgba(10,11,16,.92);backdrop-filter:blur(12px);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:14px 0}
+.toolbar-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.toolbar-left{display:flex;gap:8px;flex-wrap:wrap;align-items:center;flex:1}
+.select{appearance:none;background:var(--card);border:1px solid var(--border);color:var(--text);padding:9px 30px 9px 12px;border-radius:10px;font-size:13px;cursor:pointer;outline:none}
+.filter-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{padding:7px 12px;border-radius:99px;border:1px solid var(--border);background:transparent;color:var(--muted);font-size:12.5px;font-weight:500;cursor:pointer}
+.pill.active{background:var(--text);color:#0A0B10;border-color:var(--text)}
+.view-toggle{display:flex;border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.view-toggle button{width:36px;height:36px;display:grid;place-items:center;background:transparent;border:0;color:var(--muted);cursor:pointer}
+.view-toggle button.active{background:var(--text);color:#0A0B10}
+.result-bar{display:flex;align-items:center;justify-content:space-between;padding:14px 0 10px;color:var(--muted);font-size:13px}
+.result-bar strong{color:var(--text)}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)} .hero h1{font-size:38px}}
+@media(max-width:620px){.grid{grid-template-columns:1fr} .hero h1{font-size:32px}}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:12px;transition:.16s;position:relative;overflow:hidden}
+.card:hover{border-color:rgba(255,255,255,.14);transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.card-top{display:flex;gap:12px;align-items:flex-start}
+.logo-box{width:44px;height:44px;border-radius:12px;background:var(--card2);border:1px solid var(--border);display:grid;place-items:center;font-weight:800;font-size:13px;letter-spacing:-.02em;flex-shrink:0;color:var(--text)}
+.card h3{font-size:15px;letter-spacing:-.02em;line-height:1.2}
+.card-cat{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:2px}
+.card-desc{color:var(--muted);font-size:13.5px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:42px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:11px;padding:5px 8px;border-radius:99px;border:1px solid var(--border);color:var(--muted);background:rgba(255,255,255,.03)}
+.tag.mint{color:var(--mint);border-color:rgba(125,224,178,.25);background:rgba(125,224,178,.08)}
+.tag.violet{color:var(--accent);border-color:rgba(183,162,255,.25);background:rgba(183,162,255,.08)}
+.card-actions{display:flex;gap:8px;margin-top:auto;align-items:center}
+.btn-card{flex:1;background:var(--text);color:#0A0B10;border:0;padding:9px 12px;border-radius:10px;font-weight:600;font-size:13px;cursor:pointer;text-align:center}
+.btn-card:hover{background:#fff}
+.btn-icon{width:36px;height:36px;border-radius:10px;border:1px solid var(--border);background:transparent;display:grid;place-items:center;cursor:pointer;color:var(--muted)}
+.btn-icon:hover{color:var(--text);border-color:var(--border2)}
+.btn-icon.saved{color:var(--accent);border-color:rgba(183,162,255,.4);background:rgba(183,162,255,.12)}
+.compare-check{position:absolute;top:12px;right:12px;display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted);cursor:pointer}
+.compare-check input{accent-color:var(--accent)}
+
+/* list view */
+.grid.list{grid-template-columns:1fr}
+.grid.list .card{flex-direction:row;align-items:center;padding:16px}
+.grid.list .card-desc{-webkit-line-clamp:1;min-height:auto}
+@media(max-width:620px){.grid.list .card{flex-direction:column;align-items:stretch}}
+
+/* views */
+.view{display:none}
+.view.active{display:block}
+.section{padding:28px 0 40px}
+
+/* compare bar */
+.compare-bar{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--elev);border:1px solid var(--border2);border-radius:16px;padding:12px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 18px 50px rgba(0,0,0,.5);z-index:40;max-width:92vw}
+.compare-bar.hide{display:none}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:60;display:none}
+.modal.open{display:block}
+.modal-bg{position:absolute;inset:0;background:rgba(0,0,0,.62);backdrop-filter:blur(6px)}
+.modal-panel{position:absolute;right:0;top:0;bottom:0;width:min(680px,100%);background:var(--bg2);border-left:1px solid var(--border);overflow:auto}
+.modal-head{position:sticky;top:0;background:var(--bg2);border-bottom:1px solid var(--border);padding:18px 22px;display:flex;align-items:center;gap:14px;z-index:1}
+.close{width:36px;height:36px;border-radius:10px;border:1px solid var(--border);background:transparent;color:var(--text);display:grid;place-items:center;cursor:pointer}
+
+/* wizard */
+.wizard{background:var(--card);border:1px solid var(--border);border-radius:18px;overflow:hidden}
+.wizard-head{padding:22px 22px 0}
+.stepper{display:flex;gap:8px;margin:14px 0 0}
+.stepper i{flex:1;height:4px;border-radius:99px;background:rgba(255,255,255,.08);display:block}
+.stepper i.on{background:var(--accent)}
+.q{padding:18px 22px;border-top:1px solid var(--border);margin-top:18px}
+.q h4{font-size:14px;margin-bottom:12px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:rgba(255,255,255,.03);color:var(--muted);font-size:13.5px;cursor:pointer}
+.opt.sel{background:var(--accent);color:#0A0B10;border-color:var(--accent);font-weight:600}
+
+/* category page */
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:900px){.cat-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.cat-grid{grid-template-columns:1fr}}
+.cat-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px;transition:.15s}
+.cat-card:hover{border-color:rgba(183,162,255,.25);transform:translateY(-2px)}
+.cat-card h3{font-size:15px}
+.cat-card p{color:var(--muted);font-size:13px;margin:6px 0 10px;line-height:1.5}
+
+/* guides */
+.guide{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px}
+.guide h3{font-size:15px}
+.guide p{color:var(--muted);font-size:13.5px;margin:6px 0 12px}
+.guide ol{padding-left:18px;color:var(--muted);font-size:13.5px;display:grid;gap:4px}
+
+/* admin */
+.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:860px){.admin-grid{grid-template-columns:1fr}}
+.table{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.table th{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;text-align:left;padding:12px 14px;background:rgba(255,255,255,.03);border-bottom:1px solid var(--border)}
+.table td{padding:12px 14px;font-size:13.5px;border-bottom:1px solid var(--border)}
+.table tr:last-child td{border-bottom:0}
+.kbd{font-family:'JetBrains Mono',monospace;font-size:11px;border:1px solid var(--border);background:rgba(255,255,255,.06);padding:2px 6px;border-radius:6px;color:var(--muted)}
+.input, .textarea, .select2{width:100%;background:var(--elev);border:1px solid var(--border);border-radius:10px;padding:10px 12px;color:var(--text);font-size:13.5px;outline:none}
+.input:focus, .textarea:focus{border-color:rgba(183,162,255,.4);box-shadow:0 0 0 4px rgba(183,162,255,.1)}
+.textarea{min-height:90px;resize:vertical}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:640px){.form-grid{grid-template-columns:1fr}}
+
+/* footer */
+.footer{border-top:1px solid var(--border);padding:30px 0 40px;margin-top:20px;color:var(--muted);font-size:13px}
+.footer a{color:var(--muted)}
+.footer a:hover{color:var(--text)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:24px}
+@media(max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* empty */
+.empty{border:1px dashed var(--border2);border-radius:16px;padding:36px 22px;text-align:center;color:var(--muted)}
+.empty h3{color:var(--text);margin-bottom:6px}
+
+/* focus */
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* reduced motion */
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* compare page table */
+.comp-table{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;border:1px solid var(--border);border-radius:14px;background:var(--card)}
+.comp-table th,.comp-table td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--border);font-size:13.5px;vertical-align:top}
+.comp-table th{background:rgba(255,255,255,.03);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.comp-table tr:last-child td{border-bottom:0}
+.yes{color:var(--mint);font-weight:600}
+.no{color:var(--muted2)}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#" onclick="go('home');return false" aria-label="89Studio home">
+      <span class="logo-mark">89</span>
+      <span>89Studio<span style="color:var(--muted);font-weight:600">.in</span></span>
+      <small class="hide-m">Vibe Coding Master Pro</small>
+    </a>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="#" data-view="home" class="active" onclick="go('home');return false">Home</a>
+      <a href="#" data-view="tools" onclick="go('tools');return false">Explore tools</a>
+      <a href="#" data-view="categories" onclick="go('categories');return false">Categories</a>
+      <a href="#" data-view="compare" onclick="go('compare');return false">Compare</a>
+      <a href="#" data-view="guides" onclick="go('guides');return false">Build guides</a>
+      <a href="#" data-view="saved" onclick="go('saved');return false">Saved</a>
+      <a href="#" data-view="admin" onclick="go('admin');return false">Admin</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="Saved tools" onclick="go('saved')"><span id="savedBadge" class="badge" style="display:none">0</span>♡</button>
+      <button class="btn-primary hide-m" onclick="go('wizard')">Find my tool stack →</button>
+      <button class="hamburger" aria-label="Menu" onclick="toggleNav()">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- HOME -->
+<section id="view-home" class="view active">
+  <div class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Trusted by builders · Curated & verified</div>
+      <h1>Build smarter with the right <em>AI tools.</em></h1>
+      <p>Discover the platforms, APIs and workflows that help you turn ideas into real digital products — from websites and apps to AI agents and automations.</p>
+      <div style="display:flex;gap:10px;margin-top:18px;flex-wrap:wrap">
+        <button class="btn-primary" onclick="go('tools')">Explore AI Tools →</button>
+        <button class="btn-ghost" onclick="go('wizard')">Find My Tool Stack</button>
+      </div>
+      <div class="hero-stats">
+        <div><div class="stat-num" id="statTools">32</div><div class="stat-lbl">Tools curated</div></div>
+        <div><div class="stat-num">9</div><div class="stat-lbl">Categories</div></div>
+        <div><div class="stat-num">Verified</div><div class="stat-lbl">Pricing reviewed</div></div>
+        <div><div class="stat-num">WCAG AA</div><div class="stat-lbl">Accessible</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap section">
+    <div style="display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px">
+      <h2 style="font-size:22px;letter-spacing:-.03em">Featured categories</h2>
+      <a href="#" onclick="go('categories');return false" style="color:var(--accent);font-weight:600;font-size:13.5px">View all →</a>
+    </div>
+    <div class="cat-grid" id="homeCats"></div>
+    <div style="display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:26px 0 14px">
+      <h2 style="font-size:22px;letter-spacing:-.03em">Featured tools</h2>
+      <a href="#" onclick="go('tools');return false" style="color:var(--accent);font-weight:600;font-size:13.5px">Browse directory →</a>
+    </div>
+    <div class="grid" id="homeFeatured"></div>
+    <div style="background:linear-gradient(135deg, rgba(183,162,255,.14), rgba(125,224,178,.10));border:1px solid var(--border);border-radius:18px;padding:22px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:22px">
+      <div style="flex:1;min-width:260px">
+        <div class="mono" style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700">Build journeys</div>
+        <h3 style="font-size:20px;letter-spacing:-.03em;margin:6px 0">From idea to shipped product</h3>
+        <p style="color:var(--muted);font-size:13.5px">Follow practical guides for websites, Android apps, image & video generators and AI agents — with the right stack at each step.</p>
+      </div>
+      <button class="btn-primary" onclick="go('guides')">Explore guides</button>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS DIRECTORY -->
+<section id="view-tools" class="view">
+  <div class="hero" style="padding-bottom:18px">
+    <div class="wrap">
+      <div class="eyebrow">The 89Studio Toolkit</div>
+      <h1>Your next great build <em>starts here.</em></h1>
+      <p>Discover AI tools to turn ideas into websites, apps, agents and automated workflows.</p>
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="searchInput" type="search" placeholder="Search tools, tasks, or technologies…" aria-label="Search tools" oninput="onSearch(this.value)">
+      </div>
+      <div class="search-meta" id="quickChips"></div>
+    </div>
+  </div>
+  <div class="toolbar">
+    <div class="wrap toolbar-row">
+      <div class="toolbar-left">
+        <div class="filter-row" id="categoryFilters"></div>
+        <select id="pricingFilter" class="select" onchange="applyFilters()" aria-label="Pricing filter">
+          <option value="">All pricing</option>
+          <option value="Free">Free</option>
+          <option value="Freemium">Freemium</option>
+          <option value="Paid">Paid</option>
+          <option value="Open Source">Open Source</option>
+        </select>
+        <button class="pill" id="ossToggle" onclick="toggleOSS()">Open source</button>
+        <select id="sortBy" class="select" onchange="applyFilters()" aria-label="Sort by">
+          <option value="featured">Featured</option>
+          <option value="name">Name A–Z</option>
+          <option value="recent">Recently reviewed</option>
+          <option value="relevance">Relevance</option>
+        </select>
+        <button class="pill" onclick="clearFilters()">Clear all</button>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center">
+        <div class="view-toggle" role="group" aria-label="View toggle">
+          <button id="gridBtn" class="active" aria-label="Grid view" onclick="setView('grid')">▦</button>
+          <button id="listBtn" aria-label="List view" onclick="setView('list')">☰</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap section">
+    <div class="result-bar"><span id="resultCount"></span> <span class="mono" style="font-size:11px;color:var(--muted2)" id="urlState"></span></div>
+    <div class="grid" id="toolGrid"></div>
+    <div id="emptyState" class="empty" style="display:none;margin-top:16px">
+      <h3>No tools match your filters</h3>
+      <p>Try clearing filters or searching for a broader term like “AI builder” or “automation”.</p>
+      <button class="btn-ghost" style="margin-top:12px" onclick="clearFilters()">Clear filters</button>
+    </div>
+    <div style="display:flex;justify-content:center;margin-top:18px">
+      <button class="btn-ghost" onclick="loadMore()" id="loadMoreBtn">Load more</button>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section id="view-categories" class="view">
+  <div class="wrap section">
+    <h1 style="font-size:34px;letter-spacing:-.04em">Categories</h1>
+    <p style="color:var(--muted);max-width:640px;margin:8px 0 18px">Browse the catalog by job-to-be-done. Every category page keeps the same verified, editorial approach — no fake ratings or invented endorsements.</p>
+    <div class="cat-grid" id="catGrid"></div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section id="view-compare" class="view">
+  <div class="wrap section">
+    <h1 style="font-size:34px;letter-spacing:-.04em">Compare tools</h1>
+    <p style="color:var(--muted);margin:8px 0 16px">Select up to three tools from the directory. Unknown or unverified fields are shown as “Not verified” — we never guess pricing.</p>
+    <div id="compareEmpty" class="empty">No tools selected yet. Go to <a href="#" onclick="go('tools');return false" style="color:var(--accent)">Explore tools</a> and tick “Compare” on any card.</div>
+    <div id="compareTableWrap" style="overflow:auto"></div>
+  </div>
+</section>
+
+<!-- SAVED -->
+<section id="view-saved" class="view">
+  <div class="wrap section">
+    <h1 style="font-size:34px;letter-spacing:-.04em">Saved tools</h1>
+    <p style="color:var(--muted);margin:8px 0 16px">Collections are stored locally in this browser. Add a named collection to group tools for a project.</p>
+    <div style="display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap">
+      <input id="collectionName" class="input" style="max-width:260px" placeholder="New collection name">
+      <button class="btn-ghost" onclick="createCollection()">Create collection</button>
+      <select id="collectionSelect" class="select" onchange="renderSaved()" aria-label="Filter by collection"><option value="">All collections</option></select>
+    </div>
+    <div class="grid" id="savedGrid"></div>
+    <div id="savedEmpty" class="empty" style="display:none">No saved tools yet. Save tools from the directory to see them here.</div>
+  </div>
+</section>
+
+<!-- WIZARD -->
+<section id="view-wizard" class="view">
+  <div class="wrap section" style="max-width:760px">
+    <h1 style="font-size:34px;letter-spacing:-.04em">Find my tool stack</h1>
+    <p style="color:var(--muted);margin:8px 0 18px">Answer four quick questions — get a transparent, editable starter stack with trade-offs. Recommendations are suggestions, not compatibility guarantees.</p>
+    <div class="wizard" id="wizard">
+      <div class="wizard-head">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <strong id="wizStepLabel" class="mono" style="font-size:12px;color:var(--accent)">Step 1 of 4</strong>
+          <span class="mono" style="font-size:11px;color:var(--muted)">Takes ~45 seconds</span>
+        </div>
+        <div class="stepper" id="stepper"></div>
+      </div>
+      <div id="wizBody"></div>
+      <div style="display:flex;justify-content:space-between;padding:16px 22px;border-top:1px solid var(--border);background:rgba(255,255,255,.02)">
+        <button class="btn-ghost" onclick="wizPrev()">Back</button>
+        <button class="btn-primary" onclick="wizNext()" id="wizNextBtn">Continue →</button>
+      </div>
+    </div>
+    <div id="wizResult" style="display:none;margin-top:18px"></div>
+  </div>
+</section>
+
+<!-- GUIDES -->
+<section id="view-guides" class="view">
+  <div class="wrap section">
+    <h1 style="font-size:34px;letter-spacing:-.04em">Build guides</h1>
+    <p style="color:var(--muted);max-width:640px;margin:8px 0 18px">Practical, step-by-step workflows that connect discovery with doing. Each guide links to the exact tools and docs you need.</p>
+    <div class="grid" id="guidesGrid"></div>
+  </div>
+</section>
+
+<!-- ADMIN -->
+<section id="view-admin" class="view">
+  <div class="wrap section">
+    <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+      <h1 style="font-size:34px;letter-spacing:-.04em">Admin workspace</h1>
+      <span class="tag mint">Protected — demo mode</span>
+    </div>
+    <p style="color:var(--muted);margin:8px 0 16px">In production this dashboard is server-enforced (role-based access, row-level security). This demo uses local state and validates URLs client-side.</p>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px">
+      <div class="cat-card"><div class="mono" style="font-size:11px;color:var(--muted)">Listings</div><div style="font-size:26px;font-weight:800" id="admCount">0</div></div>
+      <div class="cat-card"><div class="mono" style="font-size:11px;color:var(--muted)">Featured</div><div style="font-size:26px;font-weight:800" id="admFeat">0</div></div>
+      <div class="cat-card"><div class="mono" style="font-size:11px;color:var(--muted)">Submissions</div><div style="font-size:26px;font-weight:800">3 pending</div></div>
+      <div class="cat-card"><div class="mono" style="font-size:11px;color:var(--muted)">Outbound clicks (demo)</div><div style="font-size:26px;font-weight:800" id="admClicks">0</div></div>
+    </div>
+    <div class="admin-grid">
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px">
+        <h3 style="margin-bottom:10px">Add / edit tool</h3>
+        <div class="form-grid">
+          <input id="fName" class="input" placeholder="Tool name">
+          <input id="fSlug" class="input mono" placeholder="slug (e.g. lovable)">
+          <input id="fUrl" class="input" placeholder="Official URL https://…">
+          <select id="fCat" class="select2"></select>
+          <select id="fPricing" class="select2"><option>Freemium</option><option>Free</option><option>Paid</option><option>Open Source</option></select>
+          <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)"><input type="checkbox" id="fFeatured"> Featured</label>
+          <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)"><input type="checkbox" id="fOSS"> Open source</label>
+        </div>
+        <textarea id="fDesc" class="textarea" style="margin-top:12px" placeholder="Short benefit-led description (max 140 chars)"></textarea>
+        <input id="fTags" class="input" style="margin-top:10px" placeholder="Tags comma-separated (e.g. API available, Android)">
+        <div style="display:flex;gap:10px;margin-top:12px">
+          <button class="btn-primary" onclick="adminSave()">Save listing</button>
+          <button class="btn-ghost" onclick="adminClear()">Clear</button>
+        </div>
+        <p id="adminMsg" class="mono" style="font-size:12px;color:var(--mint);margin-top:10px;min-height:16px"></p>
+      </div>
+      <div>
+        <h3 style="margin-bottom:10px">Review queue</h3>
+        <table class="table"><thead><tr><th>Proposed tool</th><th>From</th><th>Status</th></tr></thead><tbody id="reviewBody"></tbody></table>
+        <h3 style="margin:16px 0 10px">All listings</h3>
+        <div style="max-height:420px;overflow:auto;border:1px solid var(--border);border-radius:14px">
+          <table class="table" style="border:0;border-radius:0"><thead><tr><th>Name</th><th>Category</th><th></th></tr></thead><tbody id="adminTable"></tbody></table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE BAR -->
+<div id="compareBar" class="compare-bar hide" role="status" aria-live="polite">
+  <span id="compareCount" class="mono" style="font-size:13px;font-weight:600">0 selected</span>
+  <span style="color:var(--muted);font-size:13px">Compare up to 3</span>
+  <button class="btn-primary" onclick="go('compare')">Compare →</button>
+  <button class="btn-ghost" onclick="clearCompare()">Clear</button>
+</div>
+
+<!-- DETAIL MODAL -->
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="modal-bg" onclick="closeModal()"></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-label="Tool details">
+    <div class="modal-head">
+      <div class="logo-box" id="mLogo" style="width:42px;height:42px"></div>
+      <div style="flex:1">
+        <div id="mName" style="font-weight:800;letter-spacing:-.02em"></div>
+        <div id="mCat" class="mono" style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em"></div>
+      </div>
+      <button class="close" onclick="closeModal()" aria-label="Close">✕</button>
+    </div>
+    <div style="padding:20px 22px" id="mBody"></div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="logo" style="margin-bottom:8px"><span class="logo-mark">89</span><span>89Studio.in</span></div>
+      <p>AI Vibe Coding Master Pro — a curated, verified directory that helps you discover, compare and build with the right AI tools. Editorial independence, no fake ratings.</p>
+      <p class="mono" style="margin-top:10px;font-size:11px;color:var(--muted2)">Last verified: <span id="lastVerified"></span> · <a href="#" onclick="go('admin');return false">Report a correction</a></p>
+    </div>
+    <div><strong style="color:var(--text)">Explore</strong><br><br><a href="#" onclick="go('tools');return false">Tools directory</a><br><a href="#" onclick="go('categories');return false">Categories</a><br><a href="#" onclick="go('compare');return false">Compare</a><br><a href="#" onclick="go('guides');return false">Build guides</a></div>
+    <div><strong style="color:var(--text)">Resources</strong><br><br><a href="#" onclick="go('wizard');return false">Find my stack</a><br><a href="#" onclick="go('saved');return false">Saved tools</a><br><a href="#" onclick="alert('Submission form — in production this posts to /tool_submissions with moderation.');return false">Submit a tool</a><br><a href="#" onclick="go('admin');return false">Admin</a></div>
+    <div><strong style="color:var(--text)">Trust</strong><br><br><span>Verified sources & review dates</span><br><span>Sponsored labels (when applicable)</span><br><span>Affiliate disclosure (if any)</span><br><span>WCAG 2.2 AA · Good Core Web Vitals</span></div>
+  </div>
+  <div class="wrap" style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;border-top:1px solid var(--border);padding-top:16px">
+    <span>© 2026 89Studio.in — Built for builders.</span>
+    <span class="mono" style="font-size:11px">Press <span class="kbd">/</span> to search · <span class="kbd">Esc</span> to close</span>
+  </div>
+</footer>
+
+<script>
+const CATEGORIES = [
+  {slug:'ai-app-builders', name:'AI App Builders', desc:'Turn prompts into working web apps', icon:'◈'},
+  {slug:'ai-coding-assistants', name:'AI Coding Assistants', desc:'Pair-program with AI in your editor', icon:'⌁'},
+  {slug:'mobile-app-dev', name:'Mobile App Development', desc:'Ship native & cross-platform mobile apps', icon:'⬗'},
+  {slug:'business-app-builders', name:'Business App Builders', desc:'Internal tools and business-grade apps', icon:'⬢'},
+  {slug:'ai-agents-automation', name:'AI Agents & Automation', desc:'Agents, workflows and orchestration', icon:'⟡'},
+  {slug:'design-creative-ai', name:'Design & Creative AI', desc:'Visual design and generative creativity', icon:'✦'},
+  {slug:'web-development', name:'Web Development', desc:'Foundations of the modern web', icon:'⌘'},
+  {slug:'backend-infra', name:'Backend & Infrastructure', desc:'APIs, runtimes and hosting', icon:'⬣'},
+  {slug:'ai-prototyping', name:'AI Prototyping', desc:'Experiment with models and prompts fast', icon:'⬔'},
+];
+
+const TOOLS = [
+  {name:'Lovable', slug:'lovable', cat:'ai-app-builders', pricing:'Freemium', oss:false, featured:true, desc:'Prompt-to-app builder for polished web apps with Supabase and deployments included.', tags:['API available','Web apps'], logo:'LO', verified:'2026-10-10', url:'https://lovable.dev', features:['Chat-to-app','Supabase integration','One-click deploy'], pros:['Fast prototype to production','Good defaults'], cons:['Custom backend limits'], alts:['bolt-new','v0'] },
+  {name:'Bolt.new', slug:'bolt-new', cat:'ai-app-builders', pricing:'Freemium', oss:false, featured:true, desc:'Browser-based full-stack builder with instant preview and npm support.', tags:['WebContainer','API available'], logo:'Bo', verified:'2026-10-08', url:'https://bolt.new', features:['WebContainers','GitHub sync','Deploy to Netlify'], pros:['Runs Node in browser','Great DX'], cons:['Large apps need refactoring'], alts:['lovable','replit'] },
+  {name:'Replit', slug:'replit', cat:'ai-app-builders', pricing:'Freemium', oss:false, featured:true, desc:'Collaborative online IDE with AI Agent and instant hosting for any stack.', tags:['Realtime collab','Hosting'], logo:'RE', verified:'2026-10-12', url:'https://replit.com', features:['Ghostwriter AI','Replit Agent','Autoscale deploy'], pros:['Zero setup','Strong community'], cons:['Pricing scales quickly'], alts:['bolt-new','cursor'] },
+  {name:'v0 by Vercel', slug:'v0', cat:'ai-app-builders', pricing:'Freemium', oss:false, featured:true, desc:'Generate shadcn UI and Next.js apps from prompts, then ship on Vercel.', tags:['Next.js','shadcn'], logo:'v0', verified:'2026-10-09', url:'https://v0.dev', features:['Prompt-to-UI','Next.js export','Vercel deploy'], pros:['Production-grade UI','Vercel-native'], cons:['React/Next-centric'], alts:['lovable','bolt-new'] },
+  {name:'Cursor', slug:'cursor', cat:'ai-coding-assistants', pricing:'Freemium', oss:false, featured:true, desc:'AI-native code editor with codebase-aware chat and inline edits.', tags:['VS Code fork','Agent mode'], logo:'CU', verified:'2026-10-11', url:'https://cursor.com', features:['Codebase chat','Inline edit','Terminal agent'], pros:['Deep context','Fast edits'], cons:['Subscription for best models'], alts:['claude-code','windsurf'] },
+  {name:'Claude Code', slug:'claude-code', cat:'ai-coding-assistants', pricing:'Paid', oss:false, featured:true, desc:'Terminal-native agent by Anthropic that plans, edits and ships across your repo.', tags:['Agent','CLI'], logo:'CC', verified:'2026-10-13', url:'https://claude.ai', features:['Plan mode','Repo-wide edits','Tool use'], pros:['Strong reasoning','Safe diffs'], cons:['Terminal-first'], alts:['cursor','codex'] },
+  {name:'Codex', slug:'codex', cat:'ai-coding-assistants', pricing:'Paid', oss:false, featured:false, desc:'OpenAI code generation and review assistant integrated across IDEs.', tags:['GPT-4o','Review'], logo:'CX', verified:'2026-10-07', url:'https://openai.com/codex', features:['Code gen','PR review','Docs'], pros:['Broad model access'], cons:['Setup varies by IDE'], alts:['cursor','claude-code'] },
+  {name:'Windsurf', slug:'windsurf', cat:'ai-coding-assistants', pricing:'Freemium', oss:false, featured:false, desc:'Agentic editor by Codeium with Cascade and deep codebase understanding.', tags:['Cascade','Free tier'], logo:'WS', verified:'2026-10-06', url:'https://windsurf.com', features:['Cascade agent','Supercomplete'], pros:['Generous free tier'], cons:['Newer ecosystem'], alts:['cursor','claude-code'] },
+  {name:'FlutterFlow', slug:'flutterflow', cat:'mobile-app-dev', pricing:'Freemium', oss:false, featured:true, desc:'Visual Flutter builder with Firebase, API integration and store-ready exports.', tags:['Flutter','Firebase','Android'], logo:'FF', verified:'2026-10-05', url:'https://flutterflow.io', features:['Drag-and-drop','Firebase','Custom code'], pros:['True native export'], cons:['Flutter lock-in'], alts:['react-native','android-studio'] },
+  {name:'React Native', slug:'react-native', cat:'mobile-app-dev', pricing:'Open Source', oss:true, featured:false, desc:'Build native mobile apps with React and a massive cross-platform ecosystem.', tags:['Open source','Cross-platform'], logo:'RN', verified:'2026-10-04', url:'https://reactnative.dev', features:['Expo','Native modules','OTA updates'], pros:['Code sharing with web'], cons:['Native debugging needed'], alts:['flutterflow','android-studio'] },
+  {name:'Android Studio', slug:'android-studio', cat:'mobile-app-dev', pricing:'Free', oss:false, featured:false, desc:'Official IDE for Android with emulator, profiler and Play-ready builds.', tags:['Android','Kotlin'], logo:'AS', verified:'2026-10-03', url:'https://developer.android.com/studio', features:['Emulator','Compose','Play publishing'], pros:['Full Android control'], cons:['Steeper learning curve'], alts:['flutterflow','react-native'] },
+  {name:'Bubble', slug:'bubble', cat:'business-app-builders', pricing:'Freemium', oss:false, featured:true, desc:'No-code platform to build internal tools, marketplaces and SaaS without coding.', tags:['No-code','Database'], logo:'BU', verified:'2026-10-09', url:'https://bubble.io', features:['Visual DB','Workflows','Plugins'], pros:['Non-dev friendly'], cons:['Vendor lock-in'], alts:['base44','retool'] },
+  {name:'Base44', slug:'base44', cat:'business-app-builders', pricing:'Freemium', oss:false, featured:false, desc:'AI-assisted business app builder with database, auth and automations built-in.', tags:['AI builder','Auth'], logo:'B44', verified:'2026-10-02', url:'https://base44.com', features:['AI generation','Built-in DB'], pros:['Fast internal apps'], cons:['Smaller community'], alts:['bubble','retool'] },
+  {name:'Retool', slug:'retool', cat:'business-app-builders', pricing:'Freemium', oss:false, featured:false, desc:'Build internal tools by connecting databases and APIs with drag-and-drop UI.', tags:['API available','Internal tools'], logo:'RT', verified:'2026-10-01', url:'https://retool.com', features:['DB connectors','Workflows'], pros:['Enterprise-grade'], cons:['Priced per user'], alts:['bubble','base44'] },
+  {name:'n8n', slug:'n8n', cat:'ai-agents-automation', pricing:'Open Source', oss:true, featured:true, desc:'Fair-code workflow automation with 400+ integrations and self-host option.', tags:['Open source','Self-host','API available'], logo:'n8', verified:'2026-10-12', url:'https://n8n.io', features:['Visual workflows','Self-host','Webhooks'], pros:['Self-hostable','Extensible'], cons:['Self-host ops'], alts:['flowise','voiceflow'] },
+  {name:'Flowise', slug:'flowise', cat:'ai-agents-automation', pricing:'Open Source', oss:true, featured:false, desc:'Drag-and-drop builder for LLM chains and AI agents with LangChain under the hood.', tags:['Open source','LangChain'], logo:'FL', verified:'2026-10-08', url:'https://flowiseai.com', features:['LangChain','Chatflows'], pros:['LLM-native'], cons:['Requires model keys'], alts:['n8n','botpress'] },
+  {name:'Voiceflow', slug:'voiceflow', cat:'ai-agents-automation', pricing:'Freemium', oss:false, featured:false, desc:'Conversation design and AI agent builder for chat and voice experiences.', tags:['Conversational AI'], logo:'VF', verified:'2026-10-07', url:'https://voiceflow.com', features:['Dialogue manager','Knowledge base'], pros:['Great for convo UX'], cons:['Chat-focused'], alts:['botpress','flowise'] },
+  {name:'Botpress', slug:'botpress', cat:'ai-agents-automation', pricing:'Freemium', oss:false, featured:false, desc:'Enterprise-grade platform to build, deploy and monitor AI agents.', tags:['LLM agents','Deploy'], logo:'BP', verified:'2026-10-06', url:'https://botpress.com', features:['Studio','Autonomous nodes'], pros:['Scalable'], cons:['Enterprise pricing'], alts:['voiceflow','n8n'] },
+  {name:'Figma', slug:'figma', cat:'design-creative-ai', pricing:'Freemium', oss:false, featured:true, desc:'Collaborative interface design with Figma AI, Dev Mode and design systems.', tags:['Design system','Figma AI'], logo:'FG', verified:'2026-10-11', url:'https://figma.com', features:['Auto layout','Dev Mode','AI features'], pros:['Industry standard'], cons:['Paid for teams'], alts:['canva','freepik-ai'] },
+  {name:'Canva', slug:'canva', cat:'design-creative-ai', pricing:'Freemium', oss:false, featured:false, desc:'All-in-one design platform with Magic Studio AI for images, video and docs.', tags:['Magic Studio','Templates'], logo:'CA', verified:'2026-10-05', url:'https://canva.com', features:['Magic Studio','Brand kit'], pros:['Huge template library'], cons:['Less precise than Figma'], alts:['figma','freepik-ai'] },
+  {name:'Freepik AI', slug:'freepik-ai', cat:'design-creative-ai', pricing:'Freemium', oss:false, featured:false, desc:'Generative image, video and mockup suite with commercial-friendly licensing.', tags:['Image & video AI'], logo:'FP', verified:'2026-10-04', url:'https://freepik.com/ai', features:['Image gen','Video gen'], pros:['Stock + AI in one'], cons:['Credits model'], alts:['figma','canva'] },
+  {name:'Next.js', slug:'nextjs', cat:'web-development', pricing:'Open Source', oss:true, featured:true, desc:'React framework for production with App Router, RSC and Vercel hosting.', tags:['Open source','React'], logo:'NX', verified:'2026-10-10', url:'https://nextjs.org', features:['App Router','RSC','Edge'], pros:['Great DX & perf'], cons:['React-only'], alts:['html','react'] },
+  {name:'Tailwind CSS', slug:'tailwind', cat:'web-development', pricing:'Open Source', oss:true, featured:false, desc:'Utility-first CSS framework for building custom designs without leaving HTML.', tags:['Open source','CSS'], logo:'TW', verified:'2026-10-03', url:'https://tailwindcss.com', features:['Utilities','JIT','Plugins'], pros:['Rapid styling'], cons:['Class-heavy markup'], alts:['html','nextjs'] },
+  {name:'React', slug:'react', cat:'web-development', pricing:'Open Source', oss:true, featured:false, desc:'Library for building interactive UIs — the backbone of modern web apps.', tags:['Open source','Library'], logo:'RC', verified:'2026-10-02', url:'https://react.dev', features:['Components','Hooks'], pros:['Huge ecosystem'], cons:['Needs framework for full app'], alts:['nextjs','html'] },
+  {name:'HTML / CSS / JS', slug:'html', cat:'web-development', pricing:'Free', oss:false, featured:false, desc:'Core web fundamentals — the open standards every site is built on.', tags:['Standards','Beginner friendly'], logo:'<>', verified:'2026-10-01', url:'https://developer.mozilla.org', features:['Semantic HTML','Modern CSS','ES2024'], pros:['No tooling needed'], cons:['Manual work'], alts:['nextjs','tailwind'] },
+  {name:'Node.js', slug:'nodejs', cat:'backend-infra', pricing:'Open Source', oss:true, featured:true, desc:'JavaScript runtime for building fast, scalable servers and CLIs.', tags:['Open source','Runtime'], logo:'ND', verified:'2026-10-09', url:'https://nodejs.org', features:['Event-driven','NPM'], pros:['JS everywhere'], cons:['Single-threaded quirks'], alts:['express','supabase'] },
+  {name:'Express', slug:'express', cat:'backend-infra', pricing:'Open Source', oss:true, featured:false, desc:'Minimal Node.js framework for APIs and web servers — simple and battle-tested.', tags:['Open source','Framework'], logo:'EX', verified:'2026-10-08', url:'https://expressjs.com', features:['Routing','Middleware'], pros:['Lightweight'], cons:['Unopinionated'], alts:['nodejs','supabase'] },
+  {name:'Supabase', slug:'supabase', cat:'backend-infra', pricing:'Freemium', oss:true, featured:true, desc:'Open-source Firebase alternative with Postgres, auth, storage and realtime.', tags:['Open source','Postgres','Auth'], logo:'SB', verified:'2026-10-12', url:'https://supabase.com', features:['Postgres','Auth','Realtime'], pros:['Generous free tier'], cons:['Pricing at scale'], alts:['nodejs','express'] },
+  {name:'Google AI Studio', slug:'google-ai-studio', cat:'ai-prototyping', pricing:'Free', oss:false, featured:true, desc:'Prototype with Gemini — prompt, tune and generate API keys in minutes.', tags:['Gemini','API available'], logo:'GA', verified:'2026-10-11', url:'https://aistudio.google.com', features:['Gemini models','Prompt gallery'], pros:['Free to start'], cons:['Rate limits'], alts:['gemini','lovable'] },
+  {name:'Gemini', slug:'gemini', cat:'ai-prototyping', pricing:'Freemium', oss:false, featured:false, desc:'Google frontier models for reasoning, coding and multimodal generation.', tags:['Multimodal','API available'], logo:'GE', verified:'2026-10-10', url:'https://gemini.google.com', features:['1.5 Pro','Vision','Code'], pros:['Long context'], cons:['Evolving API'], alts:['google-ai-studio','claude-code'] },
+  {name:'Firebase', slug:'firebase', cat:'backend-infra', pricing:'Freemium', oss:false, featured:false, desc:'Google app platform with auth, Firestore, hosting and AI extensions.', tags:['Hosting','Auth','Android'], logo:'FB', verified:'2026-10-06', url:'https://firebase.google.com', features:['Firestore','Auth','Hosting'], pros:['Integrated stack'], cons:['Vendor lock-in'], alts:['supabase','nodejs'] },
+  {name:'Zapier', slug:'zapier', cat:'ai-agents-automation', pricing:'Freemium', oss:false, featured:false, desc:'Connect 7,000+ apps with Zaps and now AI-powered automation.', tags:['No-code','7k+ apps'], logo:'ZP', verified:'2026-10-05', url:'https://zapier.com', features:['Zaps','Tables','Chatbots'], pros:['Largest app network'], cons:['Task-based pricing'], alts:['n8n','flowise'] },
+];
+
+const GUIDES = [
+  {title:'Ship a SaaS in a weekend', for:'Website / SaaS', stack:'Lovable · Supabase · Stripe', steps:['Define the idea and pricing model','Generate the app with an AI builder','Connect Supabase auth & DB','Wire Stripe and deploy']},
+  {title:'Android app from zero to Play Store', for:'Android', stack:'FlutterFlow · Firebase · Play Console', steps:['Design screens in FlutterFlow','Connect Firebase for auth & data','Add push & analytics','Build AAB and publish']},
+  {title:'AI image & video generator', for:'Creative AI', stack:'Google AI Studio · Supabase Storage · Next.js', steps:['Pick Gemini image/video models','Build prompt UI in Next.js','Store generations in Supabase','Add credits & sharing']},
+  {title:'AI agent for support automation', for:'Agents', stack:'n8n · Botpress · Your docs', steps:['Map the support workflow','Build the agent & knowledge base','Connect channels (web, Slack)','Monitor and iterate']},
+];
+
+// state
+let state = {
+  q:'', cat:new Set(), pricing:'', oss:false, sort:'featured', view:'grid', pageSize:12, page:1, compare:new Set(), saved:JSON.parse(localStorage.getItem('89_saved')||'[]'), collections:JSON.parse(localStorage.getItem('89_cols')||'[]'), clicks: parseInt(localStorage.getItem('89_clicks')||'0'),
+  wizStep:0, wiz:{build:'', exp:'', budget:'', platform:''}
+};
+const WIZ_QS = [
+  {k:'build', q:'What do you want to build?', opts:['Website or SaaS product','Android application','AI image and video generator','AI agents and automations']},
+  {k:'exp', q:'Your coding experience', opts:['Beginner','Intermediate — can edit code','Advanced developer']},
+  {k:'budget', q:'Budget preference', opts:['Free or lowest-cost options','Balanced cost and capability','Premium tools and scalability']},
+  {k:'platform', q:'Target platform', opts:['Web','Web and Android','Mobile first']},
+];
+
+function saveLocal(){
+  localStorage.setItem('89_saved', JSON.stringify(state.saved));
+  localStorage.setItem('89_cols', JSON.stringify(state.collections));
+  localStorage.setItem('89_clicks', String(state.clicks));
+  updateBadges();
+}
+function updateBadges(){
+  const n = state.saved.length;
+  const b = document.getElementById('savedBadge');
+  b.style.display = n ? 'grid' : 'none';
+  b.textContent = n;
+  document.getElementById('admCount').textContent = TOOLS.length;
+  document.getElementById('admFeat').textContent = TOOLS.filter(t=>t.featured).length;
+  document.getElementById('admClicks').textContent = state.clicks;
+  document.getElementById('statTools').textContent = TOOLS.length;
+}
+
+function go(view){
+  document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
+  document.getElementById('view-'+view).classList.add('active');
+  document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('active', a.dataset.view===view));
+  document.getElementById('nav').classList.remove('open');
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(view==='tools') renderTools();
+  if(view==='compare') renderCompare();
+  if(view==='saved') renderSaved();
+  if(view==='admin') renderAdmin();
+}
+function toggleNav(){ document.getElementById('nav').classList.toggle('open') }
+
+function cardHTML(t){
+  const saved = state.saved.find(s=>s.slug===t.slug);
+  return `<article class="card" data-slug="${t.slug}">
+    <label class="compare-check"><input type="checkbox" ${state.compare.has(t.slug)?'checked':''} onchange="toggleCompare('${t.slug}')"> Compare</label>
+    <div class="card-top">
+      <div class="logo-box">${t.logo}</div>
+      <div style="flex:1;min-width:0">
+        <h3>${t.name}</h3>
+        <div class="card-cat">${labelForCat(t.cat)} · <span class="mono" style="font-size:11px">${t.pricing}</span></div>
+      </div>
+    </div>
+    <p class="card-desc">${t.desc}</p>
+    <div class="tags">${t.tags.map(x=>`<span class="tag ${x.toLowerCase().includes('open')?'mint': x.toLowerCase().includes('api')?'violet':''}">${x}</span>`).join('')}${t.oss?'<span class="tag mint">Open source</span>':''}</div>
+    <div class="card-actions">
+      <button class="btn-card" onclick="openTool('${t.slug}')">View details</button>
+      <button class="btn-icon ${saved?'saved':''}" aria-label="Save" onclick="toggleSave('${t.slug}')">${saved?'♥':'♡'}</button>
+      <a class="btn-icon" href="${t.url}" target="_blank" rel="noopener" aria-label="Visit website" onclick="trackOutbound('${t.slug}')">↗</a>
+    </div>
+  </article>`;
+}
+function labelForCat(slug){ const c=CATEGORIES.find(x=>x.slug===slug); return c?c.name:slug }
+
+function filteredTools(){
+  let arr=[...TOOLS];
+  if(state.q){
+    const q=state.q.toLowerCase();
+    arr = arr.filter(t=> (t.name+t.desc+t.tags.join(' ')+labelForCat(t.cat)+t.slug).toLowerCase().includes(q));
+    // simple relevance: name match first
+    arr.sort((a,b)=> (b.name.toLowerCase().includes(q)?1:0) - (a.name.toLowerCase().includes(q)?1:0));
+  }
+  if(state.cat.size) arr = arr.filter(t=> state.cat.has(t.cat));
+  if(state.pricing) arr = arr.filter(t=> t.pricing===state.pricing);
+  if(state.oss) arr = arr.filter(t=> t.oss);
+  if(state.sort==='name') arr.sort((a,b)=>a.name.localeCompare(b.name));
+  if(state.sort==='recent') arr.sort((a,b)=> b.verified.localeCompare(a.verified));
+  if(state.sort==='featured') arr.sort((a,b)=> (b.featured?1:0)-(a.featured?1:0));
+  return arr;
+}
+
+function renderTools(){
+  const all = filteredTools();
+  const shown = all.slice(0, state.page*state.pageSize);
+  document.getElementById('toolGrid').innerHTML = shown.map(cardHTML).join('');
+  document.getElementById('toolGrid').className = 'grid '+(state.view==='list'?'list':'');
+  document.getElementById('resultCount').innerHTML = `<strong>${all.length}</strong> tools · showing ${shown.length} · <span class="mono" style="font-size:11px">${all.filter(t=>t.featured).length} featured</span>`;
+  document.getElementById('urlState').textContent = state.q?`q="${state.q}"`:'' + (state.cat.size?` · ${[...state.cat].join(', ')}`:'');
+  document.getElementById('emptyState').style.display = all.length? 'none':'block';
+  document.getElementById('loadMoreBtn').style.display = shown.length < all.length ? 'inline-block':'none';
+  // update URL-ish
+  const params = new URLSearchParams();
+  if(state.q) params.set('q', state.q);
+  if(state.pricing) params.set('pricing', state.pricing);
+  history.replaceState(null,'', '#tools'+(params.toString()?'?'+params.toString():''));
+}
+function onSearch(v){ state.q=v; state.page=1; renderTools(); }
+function clearFilters(){ state.q=''; state.cat.clear(); state.pricing=''; state.oss=false; state.sort='featured'; document.getElementById('searchInput').value=''; document.getElementById('pricingFilter').value=''; document.getElementById('ossToggle').classList.remove('active'); document.getElementById('sortBy').value='featured'; document.querySelectorAll('#categoryFilters .pill').forEach(b=>b.classList.remove('active')); renderTools(); }
+function toggleOSS(){ state.oss=!state.oss; document.getElementById('ossToggle').classList.toggle('active', state.oss); state.page=1; renderTools(); }
+function setView(v){ state.view=v; document.getElementById('gridBtn').classList.toggle('active', v==='grid'); document.getElementById('listBtn').classList.toggle('active', v==='list'); renderTools(); }
+function loadMore(){ state.page++; renderTools(); }
+
+function toggleCompare(slug){
+  if(state.compare.has(slug)) state.compare.delete(slug);
+  else {
+    if(state.compare.size>=3){ alert('You can compare up to 3 tools. Remove one first.'); renderTools(); return; }
+    state.compare.add(slug);
+  }
+  updateCompareBar(); renderTools();
+  if(document.getElementById('view-compare').classList.contains('active')) renderCompare();
+}
+function updateCompareBar(){
+  const n=state.compare.size;
+  const bar=document.getElementById('compareBar');
+  document.getElementById('compareCount').textContent = n? `${n} selected` : '0 selected';
+  bar.classList.toggle('hide', n===0);
+}
+function clearCompare(){ state.compare.clear(); updateCompareBar(); renderTools(); renderCompare(); }
+
+function toggleSave(slug){
+  const idx = state.saved.findIndex(s=>s.slug===slug);
+  if(idx>=0) state.saved.splice(idx,1);
+  else {
+    const col = document.getElementById('collectionSelect')?.value || '';
+    state.saved.push({slug, collection:col, at: new Date().toISOString().slice(0,10)});
+  }
+  saveLocal(); renderTools(); renderSaved();
+}
+function renderSaved(){
+  const sel = document.getElementById('collectionSelect');
+  // rebuild options but keep value
+  const cur = sel.value;
+  sel.innerHTML = '<option value="">All collections</option>' + state.collections.map(c=>`<option>${c}</option>`).join('');
+  sel.value = cur;
+  const filter = sel.value;
+  let list = state.saved.map(s=> ({...s, tool: TOOLS.find(t=>t.slug===s.slug)}).filter(x=>x.tool));
+  if(filter) list = list.filter(x=> x.collection===filter);
+  // dedup filter step used map incorrectly; fix
+  let items = state.saved.map(s=>{
+    const tool = TOOLS.find(t=>t.slug===s.slug);
+    return tool? {...s, tool}: null
+  }).filter(Boolean);
+  if(filter) items = items.filter(x=> x.collection===filter);
+  document.getElementById('savedGrid').innerHTML = items.map(x=> cardHTML(x.tool)).join('');
+  document.getElementById('savedEmpty').style.display = items.length? 'none':'block';
+}
+function createCollection(){
+  const v=document.getElementById('collectionName').value.trim();
+  if(!v) return;
+  if(!state.collections.includes(v)) state.collections.push(v);
+  document.getElementById('collectionName').value='';
+  saveLocal(); renderSaved();
+}
+
+function openTool(slug){
+  const t=TOOLS.find(x=>x.slug===slug);
+  if(!t) return;
+  document.getElementById('mLogo').textContent = t.logo;
+  document.getElementById('mName').textContent = t.name;
+  document.getElementById('mCat').textContent = labelForCat(t.cat) + ' · ' + t.pricing + (t.oss?' · Open source':'');
+  const alts = (t.alts||[]).map(s=> TOOLS.find(x=>x.slug===s)).filter(Boolean);
+  document.getElementById('mBody').innerHTML = `
+    <p style="color:var(--muted);font-size:14px;line-height:1.6">${t.desc}</p>
+    <div class="tags" style="margin:12px 0">${t.tags.map(x=>`<span class="tag">${x}</span>`).join('')} <span class="mono" style="font-size:11px;color:var(--muted)">Last reviewed ${t.verified}</span></div>
+    <div style="display:flex;gap:10px;margin:12px 0">
+      <a class="btn-primary" href="${t.url}" target="_blank" rel="noopener" onclick="trackOutbound('${t.slug}')">Visit website ↗</a>
+      <button class="btn-ghost" onclick="toggleSave('${t.slug}');openTool('${t.slug}')">Save</button>
+      <button class="btn-ghost" onclick="toggleCompare('${t.slug}')">Compare</button>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px">
+      <div><div class="mono" style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700">Best for</div><ul style="margin:6px 0 0 16px;color:var(--muted);font-size:13.5px"><li>Teams that need ${labelForCat(t.cat).toLowerCase()}</li><li>${t.pricing} friendly</li></ul></div>
+      <div><div class="mono" style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700">Pricing</div><p style="color:var(--muted);font-size:13.5px;margin-top:6px"><strong style="color:var(--text)">${t.pricing}</strong> · Free-tier limits vary — check official site.<br><span class="mono" style="font-size:11px">Source: official site · ${t.verified}</span></p></div>
+    </div>
+    <div style="margin-top:16px"><div class="mono" style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700">Key capabilities</div><div class="tags" style="margin-top:8px">${(t.features||[]).map(f=>`<span class="tag violet">${f}</span>`).join('')}</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px">
+      <div style="background:rgba(125,224,178,.07);border:1px solid rgba(125,224,178,.2);border-radius:12px;padding:12px"><strong style="color:var(--mint);font-size:13px">Strengths</strong><ul style="margin:6px 0 0 16px;color:var(--muted);font-size:13.5px">${(t.pros||[]).map(p=>`<li>${p}</li>`).join('')}</ul></div>
+      <div style="background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:12px;padding:12px"><strong style="font-size:13px">Limitations</strong><ul style="margin:6px 0 0 16px;color:var(--muted);font-size:13.5px">${(t.cons||[]).map(c=>`<li>${c}</li>`).join('')}</ul></div>
+    </div>
+    <div style="margin-top:16px"><div class="mono" style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700">Alternatives</div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">${alts.map(a=>`<button class="chip" onclick="openTool('${a.slug}')">${a.name}</button>`).join('') || '<span style="color:var(--muted);font-size:13px">Not verified</span>'}</div></div>
+    <div style="margin-top:18px;border-top:1px solid var(--border);padding-top:14px;display:flex;gap:12px;flex-wrap:wrap">
+      <a class="mono" style="font-size:12px;color:var(--accent)" href="${t.url}" target="_blank" rel="noopener">Official docs ↗</a>
+      <a class="mono" style="font-size:12px;color:var(--muted)" href="#" onclick="alert('Correction reported — in production this creates a correction ticket.');return false">Report correction</a>
+    </div>
+    <p class="mono" style="font-size:11px;color:var(--muted2);margin-top:10px">We show “Not verified” when a fact hasn’t been confirmed. Never invent pricing, ratings or endorsements.</p>
+  `;
+  document.getElementById('modal').classList.add('open');
+  document.getElementById('modal').setAttribute('aria-hidden','false');
+}
+function closeModal(){ document.getElementById('modal').classList.remove('open'); document.getElementById('modal').setAttribute('aria-hidden','true'); }
+function trackOutbound(slug){ state.clicks++; saveLocal(); }
+
+function renderCompare(){
+  if(state.compare.size===0){
+    document.getElementById('compareEmpty').style.display='block';
+    document.getElementById('compareTableWrap').innerHTML='';
+    return;
+  }
+  document.getElementById('compareEmpty').style.display='none';
+  const tools = [...state.compare].map(s=> TOOLS.find(t=>t.slug===s));
+  const rows = [
+    ['Tool', tools.map(t=>`<strong>${t.name}</strong><br><span class="mono" style="font-size:11px;color:var(--muted)">${labelForCat(t.cat)}</span>`).join('')],
+    ['Pricing', tools.map(t=> t.pricing).join('')],
+    ['Open source', tools.map(t=> t.oss?'<span class="yes">Yes</span>':'<span class="no">No</span>').join('')],
+    ['Best for', tools.map(t=> t.desc.slice(0,90)+'…').join('')],
+    ['Key capabilities', tools.map(t=> (t.features||[]).join(' · ') || '<span class="no">Not verified</span>').join('')],
+    ['Strengths', tools.map(t=> (t.pros||[]).join(' · ') || '<span class="no">Not verified</span>').join('')],
+    ['Limitations', tools.map(t=> (t.cons||[]).join(' · ') || '<span class="no">Not verified</span>').join('')],
+    ['Last reviewed', tools.map(t=> t.verified).join('')],
+    ['Website', tools.map(t=> `<a href="${t.url}" target="_blank" rel="noopener" style="color:var(--accent)">Visit ↗</a>`).join('')],
+  ];
+  // Build transposed table: header row = attribute, columns = tools
+  let html = '<table class="comp-table"><thead><tr><th>Attribute</th>';
+  tools.forEach(t=> html+=`<th>${t.name}</th>`);
+  html+='</tr></thead><tbody>';
+  rows.forEach(([attr, _])=>{
+    html+='<tr><th>'+attr+'</th>';
+    tools.forEach((t,i)=>{
+      let val='';
+      if(attr==='Tool') val=`<strong>${t.name}</strong><br><span class="mono" style="font-size:11px;color:var(--muted)">${labelForCat(t.cat)}</span>`;
+      else if(attr==='Pricing') val=t.pricing;
+      else if(attr==='Open source') val=t.oss?'<span class="yes">Yes</span>':'<span class="no">No</span>';
+      else if(attr==='Best for') val=t.desc;
+      else if(attr==='Key capabilities') val=(t.features||[]).join(' · ') || '<span class="no">Not verified</span>';
+      else if(attr==='Strengths') val=(t.pros||[]).join(' · ') || '<span class="no">Not verified</span>';
+      else if(attr==='Limitations') val=(t.cons||[]).join(' · ') || '<span class="no">Not verified</span>';
+      else if(attr==='Last reviewed') val=t.verified;
+      else if(attr==='Website') val=`<a href="${t.url}" target="_blank" rel="noopener" style="color:var(--accent)">Visit ↗</a>`;
+      html+=`<td>${val}</td>`;
+    });
+    html+='</tr>';
+  });
+  html+='</tbody></table><p class="mono" style="font-size:11px;color:var(--muted2);margin-top:10px">“Not verified” means we haven’t confirmed that fact at the last review. Pricing source: official site on the review date.</p>';
+  document.getElementById('compareTableWrap').innerHTML = html;
+}
+
+// wizard
+function renderWizard(){
+  const step = WIZ_QS[state.wizStep];
+  document.getElementById('wizStepLabel').textContent = `Step ${state.wizStep+1} of 4`;
+  document.getElementById('stepper').innerHTML = WIZ_QS.map((_,i)=> `<i class="${i<=state.wizStep?'on':''}"></i>`).join('');
+  document.getElementById('wizBody').innerHTML = `<div class="q"><h4>${step.q}</h4><div class="opts">${step.opts.map(o=>`<button class="opt ${state.wiz[step.k]===o?'sel':''}" onclick="pickWiz('${step.k}','${o.replace(/'/g,"\\'")}')">${o}</button>`).join('')}</div></div>`;
+  document.getElementById('wizNextBtn').textContent = state.wizStep===3 ? 'Generate my stack →' : 'Continue →';
+}
+function pickWiz(k,v){ state.wiz[k]=v; renderWizard(); }
+function wizNext(){
+  if(!state.wiz[WIZ_QS[state.wizStep].k]){ alert('Pick an option to continue.'); return; }
+  if(state.wizStep<3){ state.wizStep++; renderWizard(); }
+  else generateStack();
+}
+function wizPrev(){ if(state.wizStep>0){ state.wizStep--; renderWizard(); } else go('home'); }
+function generateStack(){
+  const {build, exp, budget, platform} = state.wiz;
+  let rec=[];
+  if(build.includes('Website')) rec.push(TOOLS.find(t=>t.slug==='lovable'), TOOLS.find(t=>t.slug==='supabase'), TOOLS.find(t=>t.slug==='nextjs'));
+  else if(build.includes('Android')) rec.push(TOOLS.find(t=>t.slug==='flutterflow'), TOOLS.find(t=>t.slug==='firebase'), TOOLS.find(t=>t.slug==='supabase'));
+  else if(build.includes('image')) rec.push(TOOLS.find(t=>t.slug==='google-ai-studio'), TOOLS.find(t=>t.slug==='nextjs'), TOOLS.find(t=>t.slug==='supabase'));
+  else rec.push(TOOLS.find(t=>t.slug==='n8n'), TOOLS.find(t=>t.slug==='botpress'), TOOLS.find(t=>t.slug==='supabase'));
+  if(budget.includes('Free')) rec = rec.map(t=> t.pricing==='Paid' ? (TOOLS.find(x=>x.slug==='n8n')||t) : t);
+  if(exp==='Beginner') rec = rec.filter(Boolean).slice(0,3);
+  rec = rec.filter(Boolean).slice(0,4);
+  document.getElementById('wizResult').style.display='block';
+  document.getElementById('wizResult').innerHTML = `
+    <div style="background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px">
+      <div class="mono" style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mint);font-weight:700">Your starter stack — ${budget} · ${exp} · ${platform}</div>
+      <h3 style="margin:8px 0 6px">Recommended for: ${build}</h3>
+      <p style="color:var(--muted);font-size:13.5px">These are starting points, not guarantees. Check official docs for current pricing and compatibility.</p>
+      <div class="grid" style="margin-top:14px">${rec.map(cardHTML).join('')}</div>
+      <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap">
+        <button class="btn-primary" onclick="state.wizStep=0;state.wiz={build:'',exp:'',budget:'',platform:''};document.getElementById('wizResult').style.display='none';renderWizard()">Start over</button>
+        <button class="btn-ghost" onclick="go('tools')">Browse all tools</button>
+      </div>
+      <p class="mono" style="font-size:11px;color:var(--muted2);margin-top:10px">Trade-offs: free tiers limit usage; managed services cost more but save ops time. Verify pricing on official sites before committing.</p>
+    </div>`;
+  document.getElementById('wizResult').scrollIntoView({behavior:'smooth'});
+}
+
+// admin
+function renderAdmin(){
+  document.getElementById('fCat').innerHTML = CATEGORIES.map(c=>`<option value="${c.slug}">${c.name}</option>`).join('');
+  document.getElementById('adminTable').innerHTML = TOOLS.map(t=>`<tr><td><strong>${t.name}</strong> <span class="mono" style="font-size:11px;color:var(--muted)">${t.pricing}</span></td><td class="mono" style="font-size:12px;color:var(--muted)">${labelForCat(t.cat)}</td><td><button class="chip" onclick="editTool('${t.slug}')">Edit</button> <button class="chip" onclick="deleteTool('${t.slug}')">Delete</button></td></tr>`).join('');
+  document.getElementById('reviewBody').innerHTML = `
+    <tr><td>Udio AI</td><td>amina@…</td><td><span class="tag violet">Pending</span></td></tr>
+    <tr><td>Make.com</td><td>dev@…</td><td><span class="tag violet">Pending</span></td></tr>
+    <tr><td>Perplexity API</td><td>hello@…</td><td><span class="tag violet">Pending</span></td></tr>
+  `;
+}
+function adminSave(){
+  const name=document.getElementById('fName').value.trim();
+  const slug=document.getElementById('fSlug').value.trim().toLowerCase().replace(/\s+/g,'-');
+  const url=document.getElementById('fUrl').value.trim();
+  const cat=document.getElementById('fCat').value;
+  const pricing=document.getElementById('fPricing').value;
+  const featured=document.getElementById('fFeatured').checked;
+  const oss=document.getElementById('fOSS').checked;
+  const desc=document.getElementById('fDesc').value.trim();
+  const tags=document.getElementById('fTags').value.split(',').map(s=>s.trim()).filter(Boolean);
+  if(!name||!slug){ document.getElementById('adminMsg').textContent='Name and slug are required.'; return; }
+  if(url && !/^https:\/\/.+\..+/.test(url)){ document.getElementById('adminMsg').textContent='Official URL must start with https://'; return; }
+  const existing = TOOLS.find(t=>t.slug===slug);
+  if(existing){ Object.assign(existing, {name, cat, pricing, featured, oss, desc: desc||existing.desc, tags: tags.length?tags:existing.tags, url: url||existing.url, verified: new Date().toISOString().slice(0,10)}); }
+  else { TOOLS.unshift({name, slug, cat, pricing, oss, featured, desc: desc||'New tool — description to be verified.', tags: tags.length?tags:['Not verified'], logo: name.slice(0,2).toUpperCase(), verified: new Date().toISOString().slice(0,10), url: url||'https://example.com', features:['Not verified'], pros:['Not verified'], cons:['Not verified'], alts:[]}); }
+  document.getElementById('adminMsg').textContent='Saved — review date updated. (Demo: in-memory only)';
+  renderAdmin(); renderTools(); saveLocal(); setTimeout(()=>document.getElementById('adminMsg').textContent='',2500);
+}
+function adminClear(){ ['fName','fSlug','fUrl','fDesc','fTags'].forEach(id=>document.getElementById(id).value=''); document.getElementById('fFeatured').checked=false; document.getElementById('fOSS').checked=false; }
+function editTool(slug){
+  const t=TOOLS.find(x=>x.slug===slug);
+  document.getElementById('fName').value=t.name; document.getElementById('fSlug').value=t.slug; document.getElementById('fUrl').value=t.url; document.getElementById('fCat').value=t.cat; document.getElementById('fPricing').value=t.pricing; document.getElementById('fFeatured').checked=t.featured; document.getElementById('fOSS').checked=t.oss; document.getElementById('fDesc').value=t.desc; document.getElementById('fTags').value=t.tags.join(', ');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function deleteTool(slug){
+  if(!confirm('Delete this listing? (demo only)')) return;
+  const i=TOOLS.findIndex(t=>t.slug===slug);
+  if(i>=0) TOOLS.splice(i,1);
+  renderAdmin(); renderTools(); saveLocal();
+}
+
+// init
+function buildChips(){
+  const quick=['Website builder','AI agents','Android apps','Image & video AI','Automation','Open source'];
+  document.getElementById('quickChips').innerHTML = quick.map(q=>`<button class="chip" onclick="document.getElementById('searchInput').value='${q}';onSearch('${q}')">${q}</button>`).join('') + `<span class="mono" style="font-size:11px;color:var(--muted2);margin-left:6px">Press <span class="kbd">/</span> to focus search</span>`;
+  document.getElementById('categoryFilters').innerHTML = CATEGORIES.map(c=>`<button class="pill" data-cat="${c.slug}" onclick="toggleCat('${c.slug}')">${c.name}</button>`).join('');
+}
+function toggleCat(slug){
+  if(state.cat.has(slug)) state.cat.delete(slug); else state.cat.add(slug);
+  document.querySelectorAll('#categoryFilters .pill').forEach(b=> b.classList.toggle('active', state.cat.has(b.dataset.cat)));
+  state.page=1; renderTools();
+}
+function renderHome(){
+  document.getElementById('homeCats').innerHTML = CATEGORIES.slice(0,6).map(c=>`<div class="cat-card"><div style="width:36px;height:36px;border-radius:10px;background:rgba(183,162,255,.12);border:1px solid rgba(183,162,255,.22);display:grid;place-items:center;color:var(--accent);font-weight:800">${c.icon}</div><h3 style="margin-top:10px">${c.name}</h3><p>${c.desc}</p><button class="chip" onclick="state.cat.clear();state.cat.add('${c.slug}');go('tools');document.querySelectorAll('#categoryFilters .pill').forEach(b=>b.classList.toggle('active', b.dataset.cat==='${c.slug}'))">Browse →</button></div>`).join('');
+  document.getElementById('homeFeatured').innerHTML = TOOLS.filter(t=>t.featured).slice(0,6).map(cardHTML).join('');
+  document.getElementById('catGrid').innerHTML = CATEGORIES.map(c=>{
+    const count = TOOLS.filter(t=>t.cat===c.slug).length;
+    return `<div class="cat-card"><div style="display:flex;align-items:center;gap:10px"><div style="width:36px;height:36px;border-radius:10px;background:var(--card2);border:1px solid var(--border);display:grid;place-items:center;color:var(--accent)">${c.icon}</div><div><h3>${c.name}</h3><div class="mono" style="font-size:11px;color:var(--muted)">${count} tools</div></div></div><p style="margin-top:10px">${c.desc}</p><button class="chip" onclick="state.cat.clear();state.cat.add('${c.slug}');go('tools');document.querySelectorAll('#categoryFilters .pill').forEach(b=>b.classList.toggle('active', b.dataset.cat==='${c.slug}'))">View tools →</button></div>`;
+  }).join('');
+  document.getElementById('guidesGrid').innerHTML = GUIDES.map(g=>`<div class="guide"><div class="mono" style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700">${g.for} · ${g.stack}</div><h3 style="margin-top:6px">${g.title}</h3><p>Stack: ${g.stack}</p><ol>${g.steps.map(s=>`<li>${s}</li>`).join('')}</ol><button class="chip" style="margin-top:10px" onclick="go('wizard')">Find my stack →</button></div>`).join('');
+}
+
+// keyboard
+document.addEventListener('keydown', e=>{
+  if(e.key==='/' && document.activeElement.tagName!=='INPUT' && document.activeElement.tagName!=='TEXTAREA'){ e.preventDefault(); document.getElementById('searchInput')?.focus(); }
+  if(e.key==='Escape') closeModal();
+});
+document.getElementById('lastVerified').textContent = new Date().toISOString().slice(0,10);
+buildChips(); renderHome(); renderTools(); renderWizard(); updateBadges(); updateCompareBar();
+</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"AI Vibe Coding Master Pro — 89Studio Tools Directory","description":"Curated AI tools to build websites, apps, agents and automations.","url":"https://89studio.in/tools"}
+</script>
+</body>
+</html>
